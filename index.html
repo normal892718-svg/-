@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BILLU TOP UP STORE</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial,sans-serif;
+}
+
+body{
+  background:#07111f;
+  color:white;
+}
+
+.container{
+  max-width:500px;
+  margin:auto;
+  padding:18px;
+}
+
+.header{
+  background:linear-gradient(135deg,#0066ff,#00c6ff);
+  padding:28px 18px;
+  text-align:center;
+  border-radius:22px;
+  margin-bottom:18px;
+  box-shadow:0 10px 30px #0008;
+}
+
+.header h1{
+  font-size:29px;
+  margin-bottom:8px;
+}
+
+.header p{
+  font-size:14px;
+}
+
+.card{
+  background:#101d2d;
+  border:1px solid #263b55;
+  border-radius:18px;
+  padding:18px;
+  margin-bottom:15px;
+}
+
+h2{
+  font-size:20px;
+  margin-bottom:15px;
+}
+
+label{
+  display:block;
+  margin:12px 0 7px;
+  font-weight:bold;
+}
+
+input{
+  width:100%;
+  padding:14px;
+  border-radius:12px;
+  border:1px solid #39516d;
+  background:#07111f;
+  color:white;
+  font-size:16px;
+}
+
+.packages{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.package{
+  padding:15px 8px;
+  border-radius:13px;
+  border:1px solid #39516d;
+  background:#0a1727;
+  color:white;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.package:hover,
+.package.selected{
+  background:#075cff;
+  border-color:#31b8ff;
+}
+
+.order{
+  margin-top:16px;
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:13px;
+  background:#087cff;
+  color:white;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.order:hover{
+  background:#0064d9;
+}
+
+.trust{
+  text-align:center;
+  color:#9edaff;
+  font-size:13px;
+  line-height:1.6;
+}
+
+.footer{
+  text-align:center;
+  color:#8798aa;
+  font-size:12px;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1>💎 BILLU TOP UP STORE</h1>
+    <p>Fast • Simple • Secure Top-Up</p>
+  </div>
+
+  <div class="card">
+    <h2>🎮 Enter Player UID</h2>
+
+    <label>Free Fire UID</label>
+    <input
+      id="uid"
+      type="number"
+      placeholder="Enter your Free Fire UID"
+    >
+  </div>
+
+  <div class="card">
+    <h2>💎 Select Diamonds</h2>
+
+    <div class="packages">
+
+      <button class="package" onclick="selectPackage(this,'100 Diamonds')">
+        💎 100
+      </button>
+
+      <button class="package" onclick="selectPackage(this,'310 Diamonds')">
+        💎 310
+      </button>
+
+      <button class="package" onclick="selectPackage(this,'520 Diamonds')">
+        💎 520
+      </button>
+
+      <button class="package" onclick="selectPackage(this,'1060 Diamonds')">
+        💎 1060
+      </button>
+
+    </div>
+
+    <button class="order" onclick="placeOrder()">
+      Continue
+    </button>
+  </div>
+
+  <div class="card trust">
+    🛡️ Secure Order System<br>
+    📦 Order Tracking<br>
+    💬 Customer Support
+  </div>
+
+  <div class="footer">
+    © 2026 BILLU TOP UP STORE
+  </div>
+
+</div>
+
+<script>
+
+let selectedPackage = "";
+
+function selectPackage(button, packageName){
+
+  document
+    .querySelectorAll(".package")
+    .forEach(btn => btn.classList.remove("selected"));
+
+  button.classList.add("selected");
+
+  selectedPackage = packageName;
+}
+
+function placeOrder(){
+
+  const uid = document.getElementById("uid").value;
+
+  if(uid === ""){
+    alert("Please enter your Free Fire UID.");
+    return;
+  }
+
+  if(selectedPackage === ""){
+    alert("Please select a diamond package.");
+    return;
+  }
+
+  alert(
+    "Order Details\\n\\n" +
+    "UID: " + uid +
+    "\\nPackage: " + selectedPackage +
+    "\\n\\nOrder created successfully."
+  );
+}
+
+</script>
+
+</body>
+</html>
