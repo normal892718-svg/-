@@ -6,223 +6,215 @@
 <title>BILLU TOP UP STORE</title>
 
 <style>
-*{
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
-  font-family:Arial,sans-serif;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
 }
 
-body{
-  background:#07111f;
-  color:white;
+body {
+  background: #07111f;
+  color: white;
 }
 
-.container{
-  max-width:500px;
-  margin:auto;
-  padding:18px;
+header {
+  background: #101e35;
+  text-align: center;
+  padding: 25px 10px;
+  border-bottom: 2px solid #00eaff;
 }
 
-.header{
-  background:linear-gradient(135deg,#0066ff,#00c6ff);
-  padding:28px 18px;
-  text-align:center;
-  border-radius:22px;
-  margin-bottom:18px;
-  box-shadow:0 10px 30px #0008;
+header h1 {
+  color: #00eaff;
+  font-size: 27px;
 }
 
-.header h1{
-  font-size:29px;
-  margin-bottom:8px;
+header p {
+  margin-top: 8px;
+  color: #ddd;
 }
 
-.header p{
-  font-size:14px;
+.container {
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 15px;
 }
 
-.card{
-  background:#101d2d;
-  border:1px solid #263b55;
-  border-radius:18px;
-  padding:18px;
-  margin-bottom:15px;
+.heading {
+  text-align: center;
+  color: #00eaff;
+  margin-bottom: 20px;
 }
 
-h2{
-  font-size:20px;
-  margin-bottom:15px;
+.product {
+  background: #14243c;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #29415f;
 }
 
-label{
-  display:block;
-  margin:12px 0 7px;
-  font-weight:bold;
+.product h3 {
+  font-size: 17px;
 }
 
-input{
-  width:100%;
-  padding:14px;
-  border-radius:12px;
-  border:1px solid #39516d;
-  background:#07111f;
-  color:white;
-  font-size:16px;
+.price {
+  color: #00ff99;
+  margin-top: 7px;
 }
 
-.packages{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:10px;
+button {
+  background: #00d9ff;
+  color: #07111f;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
 }
 
-.package{
-  padding:15px 8px;
-  border-radius:13px;
-  border:1px solid #39516d;
-  background:#0a1727;
-  color:white;
-  cursor:pointer;
-  font-size:15px;
+.order-box {
+  background: #14243c;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 25px;
 }
 
-.package:hover,
-.package.selected{
-  background:#075cff;
-  border-color:#31b8ff;
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 7px;
+  background: #eaf1fa;
+  color: #111;
 }
 
-.order{
-  margin-top:16px;
-  width:100%;
-  padding:15px;
-  border:none;
-  border-radius:13px;
-  background:#087cff;
-  color:white;
-  font-size:17px;
-  font-weight:bold;
-  cursor:pointer;
+.order-btn {
+  width: 100%;
+  background: #00e676;
+  margin-top: 12px;
+  font-size: 16px;
 }
 
-.order:hover{
-  background:#0064d9;
-}
-
-.trust{
-  text-align:center;
-  color:#9edaff;
-  font-size:13px;
-  line-height:1.6;
-}
-
-.footer{
-  text-align:center;
-  color:#8798aa;
-  font-size:12px;
-  padding:15px;
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
 }
 </style>
 </head>
 
 <body>
 
+<header>
+  <h1>🔥 BILLU TOP UP STORE</h1>
+  <p>Fast & Secure Free Fire Top Up</p>
+</header>
+
 <div class="container">
 
-  <div class="header">
-    <h1>💎 BILLU TOP UP STORE</h1>
-    <p>Fast • Simple • Secure Top-Up</p>
+<h2 class="heading">💎 Diamond Packages</h2>
+
+<div class="product">
+  <div>
+    <h3>100 Diamonds</h3>
+    <p class="price">₹80</p>
   </div>
+  <button onclick="choose('100 Diamonds - ₹80')">Buy Now</button>
+</div>
 
-  <div class="card">
-    <h2>🎮 Enter Player UID</h2>
-
-    <label>Free Fire UID</label>
-    <input
-      id="uid"
-      type="number"
-      placeholder="Enter your Free Fire UID"
-    >
+<div class="product">
+  <div>
+    <h3>310 Diamonds</h3>
+    <p class="price">₹240</p>
   </div>
+  <button onclick="choose('310 Diamonds - ₹240')">Buy Now</button>
+</div>
 
-  <div class="card">
-    <h2>💎 Select Diamonds</h2>
+<div class="product">
+  <div>
+    <h3>520 Diamonds</h3>
+    <p class="price">₹400</p>
+  </div>
+  <button onclick="choose('520 Diamonds - ₹400')">Buy Now</button>
+</div>
 
-    <div class="packages">
+<div class="product">
+  <div>
+    <h3>1060 Diamonds</h3>
+    <p class="price">₹800</p>
+  </div>
+  <button onclick="choose('1060 Diamonds - ₹800')">Buy Now</button>
+</div>
 
-      <button class="package" onclick="selectPackage(this,'100 Diamonds')">
-        💎 100
-      </button>
+<div class="order-box">
+  <h2 class="heading">📦 Place Your Order</h2>
 
-      <button class="package" onclick="selectPackage(this,'310 Diamonds')">
-        💎 310
-      </button>
+  <form onsubmit="sendOrder(event)">
 
-      <button class="package" onclick="selectPackage(this,'520 Diamonds')">
-        💎 520
-      </button>
+    <input id="name" type="text"
+    placeholder="Enter Your Name" required>
 
-      <button class="package" onclick="selectPackage(this,'1060 Diamonds')">
-        💎 1060
-      </button>
+    <input id="uid" type="text"
+    placeholder="Enter Free Fire UID" required>
 
-    </div>
+    <select id="package" required>
+      <option value="">Select Diamond Package</option>
+      <option>100 Diamonds - ₹80</option>
+      <option>310 Diamonds - ₹240</option>
+      <option>520 Diamonds - ₹400</option>
+      <option>1060 Diamonds - ₹800</option>
+    </select>
 
-    <button class="order" onclick="placeOrder()">
-      Continue
+    <button class="order-btn" type="submit">
+      ORDER ON WHATSAPP
     </button>
-  </div>
 
-  <div class="card trust">
-    🛡️ Secure Order System<br>
-    📦 Order Tracking<br>
-    💬 Customer Support
-  </div>
-
-  <div class="footer">
-    © 2026 BILLU TOP UP STORE
-  </div>
+  </form>
+</div>
 
 </div>
 
+<footer>
+  © 2026 BILLU TOP UP STORE
+  <p>Thank You For Visiting ❤️</p>
+</footer>
+
 <script>
-
-let selectedPackage = "";
-
-function selectPackage(button, packageName){
-
-  document
-    .querySelectorAll(".package")
-    .forEach(btn => btn.classList.remove("selected"));
-
-  button.classList.add("selected");
-
-  selectedPackage = packageName;
+function choose(product) {
+  document.getElementById("package").value = product;
+  document.querySelector(".order-box").scrollIntoView({
+    behavior: "smooth"
+  });
 }
 
-function placeOrder(){
+function sendOrder(event) {
+  event.preventDefault();
 
+  const name = document.getElementById("name").value;
   const uid = document.getElementById("uid").value;
+  const pack = document.getElementById("package").value;
 
-  if(uid === ""){
-    alert("Please enter your Free Fire UID.");
-    return;
-  }
+  // Replace with your WhatsApp number
+  const phone = "91XXXXXXXXXX";
 
-  if(selectedPackage === ""){
-    alert("Please select a diamond package.");
-    return;
-  }
+  const message =
+    "BILLU TOP UP STORE ORDER\n" +
+    "Name: " + name + "\n" +
+    "Free Fire UID: " + uid + "\n" +
+    "Package: " + pack;
 
-  alert(
-    "Order Details\\n\\n" +
-    "UID: " + uid +
-    "\\nPackage: " + selectedPackage +
-    "\\n\\nOrder created successfully."
+  window.open(
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message),
+    "_blank"
   );
 }
-
 </script>
 
 </body>
