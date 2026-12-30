@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "BILLU TOP UP STORE",
+  "short_name": "BILLU STORE",
+  "description": "BILLU TOP UP STORE - Fast and Secure Free Fire Diamond Top Up. Easy ordering and reliable service.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
